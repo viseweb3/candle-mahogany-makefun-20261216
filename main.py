@@ -10,7 +10,7 @@ Makes one 216 g candle in a 75 mm jar:
 1. Melt the wax in a double boiler to 75 C; never over direct heat.
 2. Off the heat, cool to 60 C, add all 16 g fragrance, and stir slowly for 2 minutes so it binds instead of sweating out.
 3. Pour at 55 C into the wicked jar, tap out air bubbles, and leave undisturbed.
-4. Cure 10 days before the first burn; the woods deepen and the lavender stops shouting.
+4. Cure 10 days before the first burn; the woods deepen, the lavender stops shouting, and the surface sets smooth.
 
 Burn safety: trim the wick to 5 mm, burn at most 4 hours, keep away from drafts, curtains and pets, and never leave it unattended.
 """
